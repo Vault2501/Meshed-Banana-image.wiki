@@ -18,13 +18,13 @@ The scripts will copy the reticulum stack and its dependencies to `/opt/reticulu
 You can run the scripts either by themself in an installed system to install the latest version of reticulum or add the scripts to the Armbian build system in order to create images with reticulum installed.
 
 ### Build a Meshed Banana Image 
-To build a Meshed Banana image, please see [Meshed Banana Instructions]() 
+To build a Meshed Banana image, please see [Meshed Banana Instructions](https://github.com/Vault2501/Meshed-Banana-image/wiki/Build-Meshed-Banana-Image) 
 
 ### Build a Rpi4 Image 
-To build a Raspberry Pi image, please follow [Other Boards Instructions]()
+To build a Raspberry Pi image, please follow [Other Boards Instructions](https://github.com/Vault2501/Meshed-Banana-image/wiki/Build-RPi4-Image)
 
 ### Run Scripts in Booted System 
-If you already have an image, and want to add the reticulum environment, please see [Stand Alone Instructions]()
+If you already have an image, and want to add the reticulum environment, please see [Stand Alone Instructions](https://github.com/Vault2501/Meshed-Banana-image/wiki/Run-in-Booted-System)
 
 ## FAQ
 **Q:** I don't have a userpatches directory?<br>
