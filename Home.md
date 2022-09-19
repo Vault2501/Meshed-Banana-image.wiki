@@ -2,14 +2,6 @@
 A collection of scripts for preparing a Ambian image with the [reticulum stack](https://github.com/markqvist/Reticulum) and its tools/examples.
 They are used to build the images for the [Meshed Banana LoRa Device](https://github.com/Vault2501/Meshed-Banana-Device)
 
-# Table of contents
-- [How does it work](https://github.com/Vault2501/Meshed-Banana-image#how-does-it-work)
-- [How can I use it](https://github.com/Vault2501/Meshed-Banana-image#how-can-i-use-it)
-  - [Build a Meshed Banana Image](https://github.com/Vault2501/Meshed-Banana-image#build-a-modified-armbian-image-with-it)
-  - [Build a Raspberry Pi 4 Image](https://github.com/Vault2501/Meshed-Banana-image#run-scripts-on-installed-debian-based-system)
-  - [Run Scripts in Booted System](https://github.com/Vault2501/Meshed-Banana-image#run-scripts-on-installed-debian-based-system)
-- [FAQ](https://github.com/Vault2501/Meshed-Banana-image#faq)
-
 ## How does it work
 This repo contains an overlay directory with bash scripts to be used within the Armbian build system or on an already installed image.<br>
 The scripts will copy the reticulum stack and its dependencies to `/opt/reticulum_env/` and modifies `/etc/skel/.profile`, so that every user that gets created will have those copied to his home directory upon first login.
