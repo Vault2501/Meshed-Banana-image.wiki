@@ -28,7 +28,7 @@ Verwenden Sie die folgenden Anweisungen, um Reticulum auf einem vorhandenen Imag
   ```
 
 ## Nutzung
-Um dis reticulum Installation nutzen zu wollen, muessen sie entweder einen neuen User anlegen, odee die Installation in das home Verzeichniss eines existierenden Users kopieren.
+Um die reticulum Installation nutzen zu koennen, muessen sie entweder einen neuen User anlegen, oder die Installation in das home Verzeichniss eines existierenden Users kopieren.
 
 
 ### Neue Benutzer erstellen
