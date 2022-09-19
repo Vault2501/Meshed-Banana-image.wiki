@@ -4,7 +4,7 @@ Simply change the `BOARD` environment variable to a different value, and the ima
 
 Please note that this has not been tested yet, and you will get the default reticulum configuration file installed, which might require additional configuration step, depending on how you plan to use reticulum
 
-The following guide is an example on how to create images for the Raspberry Pi 4
+The following guide is an example on how to create images for the Raspberry Pi 4. Be awaere that for Raspberry Pi 4 Armbian, only Ubuntu Releases are currently supported.
 
 ### Install the Armbian Build Bystem
 Based on the instructions on [how to build Armbian images](https://docs.armbian.com/Developer-Guide_Build-Preparation/):
@@ -33,9 +33,9 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
 
   ```bash
   ./compile.sh  \
-      BOARD=bananapim2zero \
+      BOARD=rpi4b \
       BRANCH=current \
-      RELEASE=bullseye \
+      RELEASE=jammy \
       BUILD_MINIMAL=yes \
       BUILD_DESKTOP=no \
       KERNEL_ONLY=no \
@@ -62,14 +62,15 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
 
   Notes: 
   - you can change `BUILD_MINIMAL`, `BUILD_DESKTOP` to get e.g. a UI installed.
+  - for the Raspberry Pi 4 only Ubuntu releases are supported atm
   - if you change `RELEASE`, make sure you have `run_scripts.sh` added accordingly
   - changing `BRANCH` might make reticuum not work due to different device names
 
   ```bash
   ./compile.sh  \
-      BOARD=rpi4 \
+      BOARD=rpi4b \
       BRANCH=current \
-      RELEASE=bullseye \
+      RELEASE=jammy \
       BUILD_MINIMAL=yes \
       BUILD_DESKTOP=no \
       KERNEL_ONLY=no \
