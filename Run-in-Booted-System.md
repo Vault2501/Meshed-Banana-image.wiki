@@ -23,7 +23,7 @@ To install reticulum on an existing image, use the following instructions.
 
   - To install reticulum on a Rapsberry Pi 4 
   ```
-  sudo BOARD=rpi4 ./Meshed-Banana-image/userpatches/overlay/run_scripts.sh
+  sudo BOARD=rpi4b ./Meshed-Banana-image/userpatches/overlay/run_scripts.sh
   ```
 
 
