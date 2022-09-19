@@ -24,8 +24,20 @@ Verwenden Sie die folgenden Anweisungen, um Reticulum auf einem vorhandenen Imag
   - Zur Installation von Reticulum auf einem Rapsberry Pi 4
   ```
   sudo BOARD=rpi4b ./Meshed-Banana-image/userpatches/overlay/run_scripts.sh
+
   ```
 
+## Nutzung
+Um dis reticulum Installation nutzen zu wollen, muessen sie entweder einen neuen User anlegen, odee die Installation in das home Verzeichniss eines existierenden Users kopieren.
+
+
+### Neue Benutzer erstellen
+
+Wenn Sie einen neuen Benutzer erstellen, der für die Verwendung von Reticulum eingerichtet werden soll, müssen Sie den Befehl `adduser` und **NICHT** `useradd` verwenden, da letzteres den Benutzer nicht zu den erforderlichen Gruppen hinzufügt. Um also neue Benutzer fuer die reticulum Nutzung zu erstellen, führen Sie diesen Befehl aus:
+
+```
+adduser USERNAME
+```
 
 ### Kopieren der Umgebung für einen bestehenden Benutzer
 Wenn Sie die Reticulum-Umgebung für einen vorhandenen Benutzer hinzufügen möchten, führen Sie bitte den folgenden Befehl aus:
