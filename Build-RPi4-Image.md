@@ -1,4 +1,4 @@
-## Build a Modified RPi Image with it
+## Build a Modified Raspberry Pi 4 Image with it
 Although designed for creating Meshed Banana images, the Armbian Build system can also be used to create images for a lot of other SBCs with reticulum pre installed.
 Simply change the `BOARD` environment variable to a different value, and the image will created for this board.
 
