@@ -1,5 +1,6 @@
 ## Run Scripts on Booted System 
 If you already have an image, and want to add the reticulum environment, you can also run the scripts outside the Armbian build system.
+Please note - the script currently are only working on Debian packager based systems.
 
 ### Install Requirements and run Scripts
 To install reticulum on an existing image, use the following instructions.
