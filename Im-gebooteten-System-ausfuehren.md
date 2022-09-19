@@ -44,3 +44,11 @@ Wenn Sie die Reticulum-Umgebung für einen vorhandenen Benutzer hinzufügen möc
 ```
 cp -r /opt/reticulum_env/. $HOME
 ```
+
+## Starten von nomadnet
+
+Nach dem kopieren der Reticulum Umgebung, loggen Sie sich bitte als User aus und wieder ein. Danach koennen Sie das chat program nomadnet mit dem folgenden Befehl starten:
+
+```
+nomadnet
+```
