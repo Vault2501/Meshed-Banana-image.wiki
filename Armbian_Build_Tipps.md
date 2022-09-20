@@ -1,4 +1,4 @@
-# Detailed steps to prepare the Armbian build system
+# Tipps for the Armbian Build System VM 
 
 ## Before booting:
 - Resize image
