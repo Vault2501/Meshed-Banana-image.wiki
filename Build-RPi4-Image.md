@@ -16,6 +16,8 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
   wget https://cloud-images.ubuntu.com/releases/22.04/release/ubuntu-22.04-server-cloudimg-amd64-disk-kvm.img
   ```
 
+- See [Armbian Build System Tipps](Armbian_Build_Tipps) for info on e.g. resizing the image and enabling network
+
 - Boot the image in your hypervisor
   Minimum system requirements:
   - Disk size: 60GB
