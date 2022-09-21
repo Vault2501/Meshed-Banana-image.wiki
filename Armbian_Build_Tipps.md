@@ -4,6 +4,7 @@
 - Resize image
    ```
    qemu-img resize ubuntu-22.04-server-cloudimg-amd64.img +30G
+   modprobe nbd
    qemu-nbd -c /dev/nbd0 ubuntu-22.04-server-cloudimg-amd64.img
    parted
    -> resizepart 1 34.5GB
