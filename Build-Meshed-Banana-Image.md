@@ -1,6 +1,6 @@
 ## Build a Meshed Banana Image 
 This is the original intend of the script. you can build a Meshed Banana image with reticulum preinstalled and configuredby following these instructions.
-A pre built Image using this guide can be downloaded here: [Meshed Banana Image](https://drive.google.com/file/d/1DScvHtO_SD-lXaykb0QlwCe_j3PSC_U4/view?usp=sharing)
+A pre built Image using this guide can be downloaded here: [Meshed Banana Image](https://drive.google.com/file/d/1nXWuWTRe8JUrRl9gqgPucEm9WEflFm2d/view?usp=sharing)
 
 ### Install the Armbian Build Bystem
 Based on the instructions on [how to build Armbian images](https://docs.armbian.com/Developer-Guide_Build-Preparation/):
