@@ -1,6 +1,6 @@
 # Images
 Links to pre built minimal Armbian Ubuntu Jammy images.<br>
-Documentation for the images is here:<br>
+Documentation:<br>
 [Admin Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide)<br>
 [User Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/User-Guide)
 
