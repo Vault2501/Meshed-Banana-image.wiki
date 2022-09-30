@@ -1,5 +1,8 @@
 # Images
 Links to pre built minimal Armbian Ubuntu Jammy images
+Documentation for the images is here:
+[Admin Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide)
+[User Guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/User-Guide)
 
 ## WiFi Client
 These images start the normal Armbian setup routine at first boot.
