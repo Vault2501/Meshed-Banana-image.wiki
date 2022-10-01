@@ -4,10 +4,11 @@ Simply change the `BOARD` environment variable to a different value, and the ima
 
 Please note that this has not been tested yet, and you will get the default reticulum configuration file installed, which might require additional configuration step, depending on how you plan to use reticulum
 
-The following guide is an example on how to create images for the Raspberry Pi 4. Be awaere that for Raspberry Pi 4 Armbian, only Ubuntu Releases are currently supported.
-A pre built Image using this guide can be downloaded here: [Armbian Ubuntu Jammy minimal RPi4b](https://drive.google.com/file/d/1tp8m_ybmCyZzQIcNgD8Dr9ulk2z61yER/view?usp=sharing)
+The following guide is an example on how to create images for the Raspberry Pi 4. Be aware that for Raspberry Pi 4 Armbian, only Ubuntu Releases are currently supported.
 
-### Install the Armbian Build Bystem
+Pre built images can be downloaded [here](https://github.com/Vault2501/Meshed-Banana-image/wiki/Images)
+
+### Install the Armbian Build System
 Based on the instructions on [how to build Armbian images](https://docs.armbian.com/Developer-Guide_Build-Preparation/):
 
 - Download a [Ubuntu Jammy image](https://cloud-images.ubuntu.com/releases/22.04/release/) for the hypervisor of your choice (in my case kvm)
