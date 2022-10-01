@@ -33,7 +33,7 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
   ./compile.sh  \
       BOARD=bananapim2zero \
       BRANCH=current \
-      RELEASE=bullseye \
+      RELEASE=jammy \
       BUILD_MINIMAL=yes \
       BUILD_DESKTOP=no \
       KERNEL_ONLY=no \
@@ -61,13 +61,13 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
   Notes: 
   - you can change `BUILD_MINIMAL`, `BUILD_DESKTOP` to get e.g. a UI installed.
   - if you change `RELEASE`, make sure you have `run_scripts.sh` added accordingly
-  - changing `BRANCH` might make reticuum not work due to different device names
+  - changing `BRANCH` might make reticulum not work due to different device names
 
   ```bash
   ./compile.sh  \
       BOARD=bananapim2zero \
       BRANCH=current \
-      RELEASE=bullseye \
+      RELEASE=jammy \
       BUILD_MINIMAL=yes \
       BUILD_DESKTOP=no \
       KERNEL_ONLY=no \
