@@ -10,7 +10,7 @@ The scripts will copy the reticulum stack and its dependencies to `/opt/reticulu
 You can run the scripts either by themself in an installed system to install the latest version of reticulum or add the scripts to the Armbian build system in order to create images with reticulum installed.
 
 ### Pre Built Images
-- [Images](https://github.com/Vault2501/Meshed-Banana-image/wiki/Images)
+- [Images](https://github.com/Vault2501/Meshed-Banana-image/wiki/Images)<br>
 Please note that this project is still WIP, and the images are not constantly rebuilt. Some might be outdated.
 
 ### Build a Meshed Banana Image 
