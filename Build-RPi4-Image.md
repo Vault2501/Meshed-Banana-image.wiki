@@ -82,17 +82,6 @@ Based on the instructions on [how to build Armbian images](https://docs.armbian.
       COMPRESS_OUTPUTIMAGE=sha,gpg,img
   ```
 
-### First Image Boot
-The image will be available at `build/output/images`. Copy it to a micro SD card using dd or any other imager tool and boot it in the Meshed Banana.
-Upon first boot, Armbian provides a setup process for configuring the root password, as well creating a user and connecting to wifi. After this setup is finished, logout and login as the newly created user. At this first login, the reticulum files are copied into the users home. After that, please logout and login again, to have the reticulum binaries in your `PATH`.
-
-Here an example of the Armbian first boot
-
-![](https://raw.githubusercontent.com/wiki/Vault2501/Meshed-Banana-image/images/bpi_zero_bootup_new.GIF)
-
-
-### Creating new Users
-If you create a new user that should be setup to use reticulum, you need to use the `adduser` command and **NOT** `useradd`, as the latter won't add the user to required groups. So in order to create new users with everything prepared run this command:
-```
-adduser USERNAME
-```
+### Boot
+The image will be available at `build/output/images`.<br>
+Please follow the [Admin guide](https://github.com/Vault2501/Meshed-Banana-Device/wiki/Admin-Guide) for boot and setup instructions.
