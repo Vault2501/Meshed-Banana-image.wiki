@@ -8,10 +8,10 @@ Documentation:<br>
 These images start the normal Armbian setup routine at first boot.
 
 **Minimal**<br>
-[**Banana Pi Zero**](https://drive.google.com/file/d/12LTe5o08S2HRMESnPxzZcPNjmv9CkJrf/view?usp=sharing) <br>
+[**Banana Pi Zero**](https://drive.google.com/file/d/12LTe5o08S2HRMESnPxzZcPNjmv9CkJrf/view?usp=sharing)<br>
 [**Orange Pi One**](https://drive.google.com/file/d/1vk-TfqN0NI-LQiAA0Hb9fZK0UN4TeuDe/view?usp=sharing)<br>
 **Desktop**<br>
-[**Raspberry Pi 4B**]() <br>
+[**Raspberry Pi 4B**](https://drive.google.com/file/d/1BRO5PmGiz45wiLfLVFtSmaYV-iPXjeA6/view?usp=sharing)<br>
 [**Orange Pi 3 LTS**]()
 
 ## Access Point Mode
