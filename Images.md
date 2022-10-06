@@ -12,7 +12,7 @@ These images start the normal Armbian setup routine at first boot.
 [**Orange Pi One**](https://drive.google.com/file/d/1vk-TfqN0NI-LQiAA0Hb9fZK0UN4TeuDe/view?usp=sharing)<br>
 **Desktop**<br>
 [**Raspberry Pi 4B**](https://drive.google.com/file/d/1BRO5PmGiz45wiLfLVFtSmaYV-iPXjeA6/view?usp=sharing)<br>
-[**Orange Pi 3 LTS**]()
+[**Orange Pi 3 LTS**](https://drive.google.com/file/d/1OF-aoXPPgy8tAqyllUKcOouVi58BiDtP/view?usp=sharing)
 
 ## Access Point Mode
 These images start an access point with dhcp server and dnsmasq.
