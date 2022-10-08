@@ -13,7 +13,8 @@ These images start the normal Armbian setup routine at first boot.
 **Desktop**<br>
 [**Raspberry Pi 4B**](https://drive.google.com/file/d/1BRO5PmGiz45wiLfLVFtSmaYV-iPXjeA6/view?usp=sharing)<br>
 [**Orange Pi 3 LTS**](https://drive.google.com/file/d/1OF-aoXPPgy8tAqyllUKcOouVi58BiDtP/view?usp=sharing)<br>
-[**Orange Pi Zero 2**](https://drive.google.com/file/d/1jEZ5SGhnP5CvtQkYy-one5winxuxGArb/view?usp=sharing)
+[**Orange Pi Zero 2 current - no internal wifi**](https://drive.google.com/file/d/1jEZ5SGhnP5CvtQkYy-one5winxuxGArb/view?usp=sharing)<br>
+[**Orange Pi Zero 2 legacy**](https://drive.google.com/file/d/1T8znUZ82_1AXhsCB2IFUDKT4Hq5vAJ8Q/view?usp=sharing)
 
 ## Access Point Mode
 These images start an access point with dhcp server and dnsmasq.
